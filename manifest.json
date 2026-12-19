@@ -1,0 +1,14 @@
+{
+  "name": "Rapor & Profil Peserta Didik – SDN 172/III Pesisir Bukit",
+  "short_name": "Rapor SD",
+  "description": "Aplikasi pengisian dan pencetakan rapor SD Kurikulum Merdeka (offline).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15171c",
+  "theme_color": "#f5c842",
+  "lang": "id",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
